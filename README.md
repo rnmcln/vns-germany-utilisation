@@ -1,6 +1,6 @@
 # Vagus nerve stimulation for depression and epilepsy in Germany, 2019–2025
 
-[![DOI](https://zenodo.org/badge/DOI/ZENODO_DOI.svg)](https://doi.org/ZENODO_DOI)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25217303.svg)](https://doi.org/10.5281/zenodo.25217303)
 
 Extraction definitions, aggregate counts and analysis code for a nationwide study of inpatient vagus nerve stimulation (VNS) procedures in Germany by coded indication.
 
@@ -80,4 +80,4 @@ Code is released under the MIT licence.
 
 Please cite the archived release (see `CITATION.cff`):
 
-Lawson McLean A, Fink L, Kubon S, Schwarz F, Senft C, Kamp MA (2026). Vagus nerve stimulation in Germany 2019–2025: extraction and analysis code. Zenodo. https://doi.org/ZENODO_DOI
+Lawson McLean A, Fink L, Kubon S, Schwarz F, Senft C, Kamp MA (2026). Vagus nerve stimulation in Germany 2019–2025: extraction and analysis code. Zenodo. https://doi.org/10.5281/zenodo.25217303
