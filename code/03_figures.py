@@ -65,7 +65,7 @@ ax.plot(yrs, 100 * p, ls="none", marker="s", color=ACCENT, clip_on=False)
 ax.set_ylim(0, max(45, 100 * hi.max() * 1.1)); ax.set_xlim(yrs.min() - 0.3, yrs.max() + 0.3); ax.set_xticks(yrs)
 ax.set_ylabel("Depression-coded share of episodes (%)")
 letter(ax, "b")
-fig.savefig(FIG / "Figure1.pdf"); fig.savefig(RES / "figures" / "_preview_Figure1.png", dpi=200); plt.close(fig)
+fig.savefig(FIG / "Figure1.pdf", metadata={"CreationDate": None, "Creator": None, "Producer": None}); fig.savefig(RES / "figures" / "_preview_Figure1.png", dpi=200); plt.close(fig)
 
 # ---------------------------------------------------------------- Figure 2
 R = pd.read_csv(TAB / "table2_rates.csv").set_index("year")
@@ -94,7 +94,7 @@ ax.set_yscale("log"); ax.set_yticks([1, 2, 5, 10, 20]); ax.set_yticklabels(["1",
 ax.set_ylim(1, max(20, R.rr_hi.max() * 1.15)); ax.set_xlim(ry.min() - 0.4, ry.max() + 0.4); ax.set_xticks(ry)
 ax.set_ylabel("Rate ratio, epilepsy to depression")
 letter(ax, "b")
-fig.savefig(FIG / "Figure2.pdf"); fig.savefig(RES / "figures" / "_preview_Figure2.png", dpi=200); plt.close(fig)
+fig.savefig(FIG / "Figure2.pdf", metadata={"CreationDate": None, "Creator": None, "Producer": None}); fig.savefig(RES / "figures" / "_preview_Figure2.png", dpi=200); plt.close(fig)
 
 # ---------------------------------------------------------------- Figure 3 (sensitivity)
 S = pd.read_csv(TAB / "table3_sensitivity.csv")
@@ -114,7 +114,7 @@ ax.set_yticks([]); ax.spines["left"].set_visible(False)
 ax.set_xscale("log"); ax.set_xticks([1, 2, 5, 10]); ax.set_xticklabels(["1", "2", "5", "10"])
 ax.set_xlim(1, max(10, S.hi.max() * 1.15)); ax.set_ylim(-0.6, len(S) - 0.4)
 ax.set_xlabel("Pooled rate ratio, epilepsy to depression (95% CI)")
-fig.savefig(FIG / "Figure3.pdf"); fig.savefig(RES / "figures" / "_preview_Figure3.png", dpi=200); plt.close(fig)
+fig.savefig(FIG / "Figure3.pdf", metadata={"CreationDate": None, "Creator": None, "Producer": None}); fig.savefig(RES / "figures" / "_preview_Figure3.png", dpi=200); plt.close(fig)
 
 # ---------------------------------------------------------------- Figure 4 (all VNS procedure codes)
 fig, ax = plt.subplots(figsize=(4.6, 2.7))
@@ -136,5 +136,5 @@ for col, lab, c, *_ in order:
     ax.annotate(lab, xy=(yrs.max(), ylast[col]), xytext=(yrs.max() + 0.55, yv), textcoords="data", va="center",
                 fontsize=7, color=tc, annotation_clip=False,
                 arrowprops=dict(arrowstyle="-", lw=0.4, color="#9A9A9A", shrinkA=0, shrinkB=3))
-fig.savefig(FIG / "Figure4.pdf"); fig.savefig(RES / "figures" / "_preview_Figure4.png", dpi=200); plt.close(fig)
+fig.savefig(FIG / "Figure4.pdf", metadata={"CreationDate": None, "Creator": None, "Producer": None}); fig.savefig(RES / "figures" / "_preview_Figure4.png", dpi=200); plt.close(fig)
 print("figures written")

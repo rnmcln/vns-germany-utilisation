@@ -566,6 +566,20 @@
    "F32F33_destatis": 268190.0
   }
  ],
+ "suppression_bounds": {
+  "lo": {
+   "bipolar_added_rr": 4.716972750211041,
+   "reassignment_rr": 4.773344557535987,
+   "depression_total_apc": -4.148584635636199,
+   "depression_share_2023_pct": 25.0
+  },
+  "hi": {
+   "bipolar_added_rr": 4.681460850967422,
+   "reassignment_rr": 4.840391018207598,
+   "depression_total_apc": -3.933554204615408,
+   "depression_share_2023_pct": 26.973684210526315
+  }
+ },
  "sensitivity": [
   {
    "analysis": "Primary definition",

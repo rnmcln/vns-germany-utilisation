@@ -65,6 +65,7 @@ The scripts run in a few seconds and need no network access.
 ## Data handling
 
 - The DatenBrowser suppresses results based on fewer than five episodes. Suppressed cells are stored as missing with a flag, set to 2 in the analysis and bounded by 1 and 4 (`*_suppressed`, `*_lo`, `*_hi` columns).
+- Suppressed cells are also set to 1 and 4 in bounding analyses (`suppression_bounds` in `results/numbers.json`).
 - Every query was run against an assertion on the complete filter state; rubric selections were checked against the full catalogue list of the data year (`results/checks.csv`).
 - The unit is the discharge episode. Episodes cannot be linked to patients.
 

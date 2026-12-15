@@ -207,6 +207,20 @@ if PSY is not None:
 ny = [y for y in ry if y not in (2020, 2021)]
 add_sens("Excluding 2020-2021", R.loc[ny, "epi_k"], R.loc[ny, "epi_den"], R.loc[ny, "dep_k"], R.loc[ny, "dep_den"], ny,
          "pandemic years removed")
+
+# bounding: suppressed cells (1-4 episodes) set to their lower and upper bounds instead of 2
+bounds = {}
+for side in ("lo", "hi"):
+    dep_b = A.loc[ry, f"c8_dep_{side}"]
+    p_bip = pooled_rr(R.epi_k, R.epi_den, dep_b, R.dep_den + DS.loc[ry, "F31"], ry)
+    inv = "hi" if side == "lo" else "lo"      # larger overlap terms leave fewer 'other' episodes to reassign
+    sdep = (A["c8_sDepBip"] - A[f"c8_pDepBip_sDepBip_{inv}"] - A[f"c8_pG40_sDepBip_{inv}"]).clip(lower=0)
+    sepi = (A["c8_sG40"] - A[f"c8_pG40_sG40_{inv}"] - A[f"c8_pDepBip_sG40_{inv}"]).clip(lower=0)
+    p_re = pooled_rr(A.loc[ry, "c8_pG40"] + sepi.loc[ry], R.epi_den, A.loc[ry, "c8_pDep"] + sdep.loc[ry], R.dep_den, ry)
+    t_dep = poisson_trend(dep_b, ry)
+    bounds[side] = {"bipolar_added_rr": p_bip["rr"], "reassignment_rr": p_re["rr"],
+                    "depression_total_apc": t_dep["apc"], "depression_share_2023_pct": float(100 * dep_b[2023] / A.loc[2023, "c8_all"])}
+NUM["suppression_bounds"] = bounds
 S = pd.DataFrame(sens)
 S.to_csv(TAB / "table3_sensitivity.csv", index=False)
 NUM["sensitivity"] = S.round(4).to_dict(orient="records")
