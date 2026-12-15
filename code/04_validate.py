@@ -1,4 +1,4 @@
-"""Consistency checks on the extracted aggregates and agreement with an earlier, independent
+"""Consistency checks on the extracted aggregates and agreement with the independent duplicate
 extraction of the 2019-2022 data (principal-diagnosis listings and totals). Writes results/checks.csv."""
 from pathlib import Path
 import json, re
@@ -7,7 +7,7 @@ import pandas as pd
 ROOT = Path(__file__).resolve().parents[1]
 RAW = ROOT / "data" / "raw" / "inek"
 out = []
-RERUN = json.loads((RAW / "inek_drg_rerun.json").read_text(encoding="utf-8")) if (RAW / "inek_drg_rerun.json").exists() else {}
+RERUN = json.loads((RAW / "inek_drg_repeated_queries.json").read_text(encoding="utf-8")) if (RAW / "inek_drg_repeated_queries.json").exists() else {}
 
 
 def chk(name, year, ok, detail=""):
@@ -19,9 +19,9 @@ for f in sorted(RAW.glob("inek_drg_20*.json")):
     d = json.loads(f.read_text(encoding="utf-8"))
     for q, rec in RERUN.get(str(y), {}).items():
         first = d.get(q)
-        chk(f"first-session record superseded by re-run ({q})", y, True,
-            f"first session: {None if first is None else first.get('n')} with "
-            f"{0 if first is None else sum(len(v) for v in first['sel'].values())} codes; re-run: {rec['n']}")
+        chk(f"repeated query supersedes failed first execution ({q})", y, True,
+            f"first execution: {None if first is None else first.get('n')} with "
+            f"{0 if first is None else sum(len(v) for v in first['sel'].values())} codes; repeated: {rec['n']}")
         d[q] = rec
     n = lambda q: (d.get(q) or {}).get("n")
     ref = {"G40": set(d["den_G40"]["sel"]["pdx"]), "DEP": set(d["den_Dep"]["sel"]["pdx"]), "BIP": set(d["den_Bip"]["sel"]["pdx"])}
@@ -53,8 +53,8 @@ for f in sorted(RAW.glob("inek_drg_20*.json")):
     chk("register total equals query total (c8 principal diagnoses)", y, abs(sum(reg.values()) - c8) < 1e-9,
         f"{sum(reg.values())} vs {c8}")
 
-# 3 agreement with the earlier independent extraction (2019-2022)
-E = pd.read_csv(ROOT / "data" / "validation" / "earlier_extraction_2019_2022.csv")
+# 3 agreement with the independent duplicate extraction (2019-2022)
+E = pd.read_csv(ROOT / "data" / "validation" / "duplicate_extraction_2019_2022.csv")
 qmap = {"5-059.c8": "c8_all", "5-059.d8": "d8_all", "5-059.84": "84_all", "5-059.a2": "a2_all"}
 for _, r in E.iterrows():
     d = json.loads((RAW / f"inek_drg_{int(r['year'])}.json").read_text(encoding="utf-8"))
@@ -64,7 +64,7 @@ for _, r in E.iterrows():
     else:
         rows = [x for x in v["regs"]["Hauptdiagnosen"]["rows"] if x[0] == r["item"] or (r["item"] == "Rest" and x[0] == "---")]
         new = float(rows[0][2]) if rows else None
-    chk(f"earlier extraction {r['procedure']} {r['item']}", int(r["year"]), new == float(r["episodes"]), f"{r['episodes']} vs {new}")
+    chk(f"duplicate extraction {r['procedure']} {r['item']}", int(r["year"]), new == float(r["episodes"]), f"{r['episodes']} vs {new}")
 
 C = pd.DataFrame(out)
 (ROOT / "results").mkdir(exist_ok=True)

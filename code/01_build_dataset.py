@@ -30,9 +30,9 @@ def load_inek(kind="drg"):
     for f in sorted((RAW / "inek").glob(f"inek_{kind}_20*.json")):
         year = int(re.search(r"(\d{4})", f.name).group(1))
         out[year] = json.loads(f.read_text(encoding="utf-8"))
-    # queries re-run in a second extraction session (incomplete code selection or missing result in the
-    # first session, or added later) replace or extend the first-session records
-    add = RAW / "inek" / f"inek_{kind}_rerun.json"
+    # repeated queries (a check failed on first execution, or the query was added later) replace or
+    # extend the records of the first execution
+    add = RAW / "inek" / f"inek_{kind}_repeated_queries.json"
     if add.exists():
         for y, recs in json.loads(add.read_text(encoding="utf-8")).items():
             out.setdefault(int(y), {}).update(recs)

@@ -39,7 +39,7 @@ data/
   raw/destatis/            extract of GENESIS table 23131-0001 (principal diagnoses G40, F31, F32, F33)
   raw/eurostat/            population on 1 January, Germany
   derived/                 analysis-ready tables written by 01_build_dataset.py
-  validation/              counts from an independent earlier extraction (2019-2022)
+  validation/              counts from the independent duplicate extraction (2019-2022)
 metadata/
   query_manifest.csv       definition of every DatenBrowser query
 results/
