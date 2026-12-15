@@ -1,7 +1,7 @@
 cff-version: 1.2.0
 message: "If you use this code or data, please cite the archived release."
 title: "Vagus nerve stimulation in Germany 2019–2025: extraction and analysis code"
-version: 1.0.2
+version: 1.0.3
 doi: 10.5281/zenodo.25217303
 date-released: 2026-12-15
 license: MIT

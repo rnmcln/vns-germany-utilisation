@@ -7,20 +7,20 @@ Extraction definitions, aggregate counts and analysis code for a nationwide stud
 ## Study summary
 
 - **Design:** repeated cross-sectional analysis of aggregate hospital billing data transmitted under § 21 KHEntgG, queried in the InEK DatenBrowser (data years 2019 to 2025; preliminary January–May deliveries 2024 to 2026).
-- **Outcome:** inpatient episodes with OPS 5-059.c8 (implantation or replacement of a VNS system with electrode), classified by principal diagnosis: epilepsy (G40), unipolar depression (F32, F33), bipolar depressive episode (F31.3–F31.5) or other. Generator replacement (5-059.d8) and electrode codes (5-059.84, 5-059.92, 5-059.a2) are reported descriptively.
-- **Rates:** implantation episodes per 100,000 inpatient episodes with the same principal diagnosis, using the Destatis hospital diagnosis statistics (GENESIS table 23131-0001) as denominators; population from Eurostat (demo_pjan).
+- **Outcome:** inpatient stays with OPS 5-059.c8 (implantation or replacement of a complete VNS system), called implantations, classified by main diagnosis: epilepsy (G40), unipolar depression (F32, F33), bipolar depressive episode (F31.3–F31.5) or other. Generator replacement (5-059.d8) and electrode codes (5-059.84, 5-059.92, 5-059.a2) are reported descriptively.
+- **Rates:** implantations per 100,000 hospital stays with the same main diagnosis, using the Destatis hospital diagnosis statistics (GENESIS table 23131-0001) as denominators; population from Eurostat (demo_pjan).
 - **Models:** exact Poisson and conditional intervals; quasi-Poisson log-linear trends and pooled rate ratio; trend-based prediction for 2025 by simulation (seed 20251215); five alternative case definitions and denominators.
 
 ## Main results
 
 | | 2019–2025 |
 |---|---|
-| System implantation episodes (5-059.c8) | 1,286 |
-| Epilepsy principal diagnosis | 829 (64.5%) |
-| Depression principal diagnosis (unipolar and bipolar) | 391 (30.4%) |
-| Other principal diagnosis | 66 (5.1%) |
-| Implantations per 100,000 epilepsy hospitalisations | 95.0 |
-| Implantations per 100,000 unipolar depression hospitalisations | 19.4 |
+| Implantations (5-059.c8) | 1,286 |
+| Epilepsy as main diagnosis | 829 (64.5%) |
+| Depression as main diagnosis (unipolar and bipolar) | 391 (30.4%) |
+| Other main diagnosis | 66 (5.1%) |
+| Implantations per 100,000 hospital stays for epilepsy | 95.0 |
+| Implantations per 100,000 hospital stays for unipolar depression | 19.4 |
 | Pooled rate ratio, epilepsy vs unipolar depression (95% CI) | 4.88 (4.07–5.85) |
 | Range of rate ratios across alternative analyses | 4.71–7.12 |
 | Depression-coded implantations, 2025 observed vs predicted from 2019–2024 trend | 64 vs 38 (95% PI 20–63) |
@@ -67,7 +67,7 @@ The scripts run in a few seconds and need no network access.
 - The DatenBrowser suppresses results based on fewer than five episodes. Suppressed cells are stored as missing with a flag, set to 2 in the analysis and bounded by 1 and 4 (`*_suppressed`, `*_lo`, `*_hi` columns).
 - Suppressed cells are also set to 1 and 4 in bounding analyses (`suppression_bounds` in `results/numbers.json`).
 - Every query was run against an assertion on the complete filter state; rubric selections were checked against the full catalogue list of the data year (`results/checks.csv`).
-- The unit is the discharge episode. Episodes cannot be linked to patients.
+- The unit is the hospital stay. Stays cannot be linked to patients.
 
 ## Data sources and licences
 

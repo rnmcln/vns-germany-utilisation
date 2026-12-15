@@ -42,13 +42,13 @@ yrs = cnt.index.values
 fig, axs = plt.subplots(1, 2, figsize=(7.2, 2.6), gridspec_kw={"wspace": 0.55})
 ax = axs[0]
 series = [("epilepsy_G40", "Epilepsy (G40)", DARK, "o", True), ("depression_total", "Depression (F32, F33, F31.3–F31.5)", ACCENT, "s", True),
-          ("other", "Other principal diagnosis", LIGHT, "^", True)]
+          ("other", "Other main diagnosis", LIGHT, "^", True)]
 for col, lab, c, mk, filled in series:
     ax.plot(yrs, cnt[col], color=c, marker=mk, mfc=c, mec=c, lw=0.8, clip_on=False)
 ax.plot(yrs, cnt["system_c8"], color=MID, lw=0.6, ls=(0, (3, 2)), marker="o", mfc="white", mec=MID, ms=3, clip_on=False)
 ymax = cnt["system_c8"].max() * 1.08
 ax.set_ylim(0, ymax); ax.set_xlim(yrs.min() - 0.3, yrs.max() + 0.3)
-ax.set_xticks(yrs); ax.set_ylabel("System implantation episodes per year")
+ax.set_xticks(yrs); ax.set_ylabel("Implantations per year")
 last = yrs.max()
 end_label(ax, last + 0.15, cnt.loc[last, "system_c8"], "All", MID)
 end_label(ax, last + 0.15, cnt.loc[last, "epilepsy_G40"], "Epilepsy", DARK)
@@ -63,7 +63,7 @@ lo = stats.beta.ppf(0.025, k, n - k + 1); hi = stats.beta.ppf(0.975, k + 1, n - 
 ax.vlines(yrs, 100 * lo, 100 * hi, color=ACCENT, lw=0.8)
 ax.plot(yrs, 100 * p, ls="none", marker="s", color=ACCENT, clip_on=False)
 ax.set_ylim(0, max(45, 100 * hi.max() * 1.1)); ax.set_xlim(yrs.min() - 0.3, yrs.max() + 0.3); ax.set_xticks(yrs)
-ax.set_ylabel("Depression-coded share of episodes (%)")
+ax.set_ylabel("Share with depression diagnosis (%)")
 letter(ax, "b")
 fig.savefig(FIG / "Figure1.pdf", metadata={"CreationDate": None, "Creator": None, "Producer": None}); fig.savefig(RES / "figures" / "_preview_Figure1.png", dpi=200); plt.close(fig)
 
@@ -78,7 +78,7 @@ ax.plot(ry - off, R.epi_rate, ls="none", marker="o", color=DARK)
 ax.vlines(ry + off, R.dep_lo, R.dep_hi, color=ACCENT, lw=0.8)
 ax.plot(ry + off, R.dep_rate, ls="none", marker="s", color=ACCENT)
 ax.set_ylim(0, R.epi_hi.max() * 1.08); ax.set_xlim(ry.min() - 0.4, ry.max() + 0.4); ax.set_xticks(ry)
-ax.set_ylabel("Implantation episodes per 100,000 inpatient\nepisodes with the same principal diagnosis")
+ax.set_ylabel("Implantations per 100,000 hospital stays\nwith the same main diagnosis")
 end_label(ax, ry.max() + 0.12, R.epi_rate.iloc[-1], "Epilepsy", DARK)
 end_label(ax, ry.max() + 0.12, R.dep_rate.iloc[-1], "Depression", ACCENT)
 letter(ax, "a")
@@ -88,7 +88,7 @@ ax.plot(ry, R.rate_ratio, ls="none", marker="o", mfc="white", mec=DARK, color=DA
 prr = NUM["rates"]["pooled_rr"]
 ax.axhspan(prr["lo"], prr["hi"], color="#E5E5E5", lw=0, zorder=0)
 ax.axhline(prr["rr"], color=MID, lw=0.6, zorder=1)
-ax.annotate(f"Pooled {prr['rr']:.1f}", (1.0, prr["rr"]), xycoords=("axes fraction", "data"), xytext=(4, 0),
+ax.annotate(f"Overall {prr['rr']:.1f}", (1.0, prr["rr"]), xycoords=("axes fraction", "data"), xytext=(4, 0),
             textcoords="offset points", va="center", fontsize=7, color=MID, annotation_clip=False)
 ax.set_yscale("log"); ax.set_yticks([1, 2, 5, 10, 20]); ax.set_yticklabels(["1", "2", "5", "10", "20"])
 ax.set_ylim(1, max(20, R.rr_hi.max() * 1.15)); ax.set_xlim(ry.min() - 0.4, ry.max() + 0.4); ax.set_xticks(ry)
@@ -98,9 +98,9 @@ fig.savefig(FIG / "Figure2.pdf", metadata={"CreationDate": None, "Creator": None
 
 # ---------------------------------------------------------------- Figure 3 (sensitivity)
 S = pd.read_csv(TAB / "table3_sensitivity.csv")
-labels = {"Primary": "Primary definition", "Bipolar": "Bipolar depressive episodes added",
-          "Severe": "Severe-episode codes only", "Secondary": "Secondary-diagnosis reassignment",
-          "InEK": "InEK DRG + PSY denominators", "Excluding": "Excluding 2020–2021"}
+labels = {"Primary": "Main analysis", "Bipolar": "Bipolar depression included",
+          "Severe": "Severe-episode codes only", "Secondary": "Assigned by secondary diagnosis",
+          "InEK": "InEK denominators", "Excluding": "Without 2020 and 2021"}
 fig, ax = plt.subplots(figsize=(3.5, 2.2))
 yy = np.arange(len(S))[::-1]
 for i, (_, r) in zip(yy, S.iterrows()):
@@ -113,19 +113,19 @@ for i, (_, r) in zip(yy, S.iterrows()):
 ax.set_yticks([]); ax.spines["left"].set_visible(False)
 ax.set_xscale("log"); ax.set_xticks([1, 2, 5, 10]); ax.set_xticklabels(["1", "2", "5", "10"])
 ax.set_xlim(1, max(10, S.hi.max() * 1.15)); ax.set_ylim(-0.6, len(S) - 0.4)
-ax.set_xlabel("Pooled rate ratio, epilepsy to depression (95% CI)")
+ax.set_xlabel("Overall rate ratio, epilepsy to depression (95% CI)")
 fig.savefig(FIG / "Figure3.pdf", metadata={"CreationDate": None, "Creator": None, "Producer": None}); fig.savefig(RES / "figures" / "_preview_Figure3.png", dpi=200); plt.close(fig)
 
 # ---------------------------------------------------------------- Figure 4 (all VNS procedure codes)
 fig, ax = plt.subplots(figsize=(4.6, 2.7))
-ser = [("any_vns_episode", "Any VNS code", DARK, "o", "white"), ("system_c8", "System (5-059.c8)", ACCENT, "s", ACCENT),
+ser = [("any_vns_episode", "Any VNS code", DARK, "o", "white"), ("system_c8", "Implantation (5-059.c8)", ACCENT, "s", ACCENT),
        ("generator_d8", "Generator only (5-059.d8)", MID, "D", MID),
        ("electrode_removal_a2", "Electrode removal (5-059.a2)", LIGHT, "v", "white"),
-       ("electrode_84_without_c8", "Electrode without system code (5-059.84)", LIGHT, "^", LIGHT)]
+       ("electrode_84_without_c8", "Electrode only (5-059.84)", LIGHT, "^", LIGHT)]
 for col, lab, c, mk, mf in ser:
     ax.plot(yrs, cnt[col], color=c, marker=mk, mfc=mf, mec=c, lw=0.8, clip_on=False)
 ax.set_ylim(0, cnt["any_vns_episode"].max() * 1.08); ax.set_xlim(yrs.min() - 0.3, yrs.max() + 0.3); ax.set_xticks(yrs)
-ax.set_ylabel("Episodes per year")
+ax.set_ylabel("Hospital stays per year")
 ylast = {col: cnt.loc[yrs.max(), col] for col, *_ in ser}
 order = sorted(ser, key=lambda s_: ylast[s_[0]])
 gap = cnt["any_vns_episode"].max() * 0.07
