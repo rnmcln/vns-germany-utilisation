@@ -1,0 +1,23 @@
+query_id,data_sets,procedure_filter,principal_diagnosis_filter,secondary_diagnosis_filter,registers_read,purpose
+c8_all,DRG 2019-2025; PSY 2020-2025; DRG Jan-May 2024-2026,5-059.c8,,,"Hauptdiagnosen, Nebendiagnosen, Prozeduren, Krankenhaus (DRG only)",VNS system implantation or replacement episodes
+c8_pG40,DRG 2019-2025; DRG Jan-May 2024-2026,5-059.c8,G40.*,,,epilepsy as principal diagnosis
+c8_pDep,DRG 2019-2025; DRG Jan-May 2024-2026,5-059.c8,F32.* or F33.*,,,unipolar depressive disorder as principal diagnosis
+c8_pBip,DRG 2019-2025; DRG Jan-May 2024-2026,5-059.c8,F31.3* or F31.4 or F31.5,,,bipolar disorder with current depressive episode as principal diagnosis
+c8_pSev,DRG 2019-2025,5-059.c8,F32.2 or F32.3 or F33.2 or F33.3,,,severe depressive episode codes (sensitivity analysis)
+c8_sG40,DRG 2019-2025,5-059.c8,,G40.*,,epilepsy coded as secondary diagnosis
+c8_sDepBip,DRG 2019-2025,5-059.c8,,F32.* F33.* F31.3* F31.4 F31.5,,depression coded as secondary diagnosis
+c8_pDepBip_sG40,DRG 2019-2025,5-059.c8,F32.* F33.* F31.3* F31.4 F31.5,G40.*,,overlap term for reassignment of other principal diagnoses
+c8_pG40_sDepBip,DRG 2019-2025,5-059.c8,G40.*,F32.* F33.* F31.3* F31.4 F31.5,,overlap term for reassignment of other principal diagnoses
+c8_pG40_sG40,DRG 2019-2025,5-059.c8,G40.*,G40.*,,overlap term for reassignment of other principal diagnoses
+c8_pDepBip_sDepBip,DRG 2019-2025,5-059.c8,F32.* F33.* F31.3* F31.4 F31.5,F32.* F33.* F31.3* F31.4 F31.5,,overlap term for reassignment of other principal diagnoses
+d8_all,DRG 2019-2025,5-059.d8,,,Hauptdiagnosen,pulse generator replacement without electrode replacement
+d8_pG40,DRG 2019-2025,5-059.d8,G40.*,,,generator replacement with epilepsy principal diagnosis
+d8_pDepBip,DRG 2019-2025,5-059.d8,F32.* F33.* F31.3* F31.4 F31.5,,,generator replacement with depression principal diagnosis
+84_all,DRG 2019-2025,5-059.84,,,"Hauptdiagnosen, Prozeduren",VNS electrode implantation or replacement; Prozeduren register gives co-coding with 5-059.c8
+a2_all,DRG 2019-2025,5-059.a2,,,Hauptdiagnosen,VNS electrode removal
+92_all,DRG 2019-2025,5-059.92,,,Hauptdiagnosen,VNS electrode revision
+any_vns,DRG 2019-2025,5-059.c8 or 5-059.d8 or 5-059.84 or 5-059.a2 or 5-059.92,,,,episodes with any VNS procedure code (no double counting)
+den_G40,DRG 2019-2025; PSY 2020-2025,,G40.*,,,episodes with epilepsy as principal diagnosis
+den_Dep,DRG 2019-2025; PSY 2020-2025,,F32.* or F33.*,,,episodes with unipolar depressive disorder as principal diagnosis
+den_Bip,DRG 2019-2025; PSY 2020-2025,,F31.3* or F31.4 or F31.5,,,episodes with bipolar depressive episode as principal diagnosis
+den_Sev,DRG 2019-2025; PSY 2020-2025,,F32.2 or F32.3 or F33.2 or F33.3,,,episodes with severe depressive episode codes as principal diagnosis

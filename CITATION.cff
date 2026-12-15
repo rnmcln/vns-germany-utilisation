@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the archived release."
+title: "Vagus nerve stimulation in Germany 2019–2025: extraction and analysis code"
+version: 1.0.0
+date-released: 2026-12-15
+license: MIT
+repository-code: "https://github.com/rnmcln/vns-germany-utilisation"
+authors:
+  - family-names: Lawson McLean
+    given-names: Aaron
+    orcid: "https://orcid.org/0000-0001-5528-6905"
+    affiliation: "Department of Neurosurgery, Jena University Hospital, Friedrich Schiller University Jena"
+  - family-names: Fink
+    given-names: Larissa
+    affiliation: "Brandenburg Medical School Theodor Fontane"
+  - family-names: Kubon
+    given-names: Sophie
+    affiliation: "Department of Neurosurgery, Jena University Hospital, Friedrich Schiller University Jena"
+  - family-names: Schwarz
+    given-names: Falko
+    affiliation: "Department of Neurosurgery, Jena University Hospital, Friedrich Schiller University Jena"
+  - family-names: Senft
+    given-names: Christian
+    affiliation: "Department of Neurosurgery, Jena University Hospital, Friedrich Schiller University Jena"
+  - family-names: Kamp
+    given-names: Marcel A.
+    affiliation: "Brandenburg Medical School Theodor Fontane"
+keywords:
+  - vagus nerve stimulation
+  - treatment-resistant depression
+  - drug-resistant epilepsy
+  - health services research
+  - administrative data
+  - Germany

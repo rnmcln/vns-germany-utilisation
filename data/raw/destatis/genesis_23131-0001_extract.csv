@@ -1,0 +1,6 @@
+# Source: Statistisches Bundesamt (Destatis), GENESIS-Online table 23131-0001 "Krankenhauspatienten: Deutschland, Jahre, Hauptdiagnose ICD-10 (1-3-Steller Hierarchie)", Stand: 01.12.2026 / 08:24:23; accessed 15.12.2026. Licence: Datenlizenz Deutschland - Namensnennung - Version 2.0. Unit: patients discharged from full inpatient hospital treatment (including deaths and same-day cases).
+code,label,2016,2017,2018,2019,2020,2021,2022,2023,2024,2025
+F31,"Bipolare affektive Störung",24455,23642,23432,23418,21469,21026,21530,22305,22447,23274
+F32,"Depressive Episode",118421,117106,111004,105828,92433,98951,99969,98551,97762,99026
+F33,"Rezidivierende depressive Störung",145007,149091,153164,158569,141607,145944,152199,160475,163859,169164
+G40,"Epilepsie",147961,147685,142845,140073,124126,122075,119852,121218,121905,123287

@@ -1,0 +1,43 @@
+{
+  "title": "Vagus nerve stimulation in Germany 2019–2025: extraction and analysis code",
+  "description": "Query definitions, aggregate counts and analysis code for a nationwide study of inpatient vagus nerve stimulation procedures in Germany by coded indication (epilepsy, depression), 2019 to 2025, based on § 21 KHEntgG hospital billing data (InEK DatenBrowser), Destatis hospital diagnosis statistics and Eurostat population data.",
+  "upload_type": "software",
+  "license": "MIT",
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "Lawson McLean, Aaron",
+      "affiliation": "Department of Neurosurgery, Jena University Hospital, Friedrich Schiller University Jena",
+      "orcid": "0000-0001-5528-6905"
+    },
+    {
+      "name": "Fink, Larissa",
+      "affiliation": "Brandenburg Medical School Theodor Fontane"
+    },
+    {
+      "name": "Kubon, Sophie",
+      "affiliation": "Department of Neurosurgery, Jena University Hospital, Friedrich Schiller University Jena"
+    },
+    {
+      "name": "Schwarz, Falko",
+      "affiliation": "Department of Neurosurgery, Jena University Hospital, Friedrich Schiller University Jena"
+    },
+    {
+      "name": "Senft, Christian",
+      "affiliation": "Department of Neurosurgery, Jena University Hospital, Friedrich Schiller University Jena"
+    },
+    {
+      "name": "Kamp, Marcel A.",
+      "affiliation": "Brandenburg Medical School Theodor Fontane"
+    }
+  ],
+  "keywords": [
+    "vagus nerve stimulation",
+    "treatment-resistant depression",
+    "drug-resistant epilepsy",
+    "health services research",
+    "administrative data",
+    "Germany",
+    "InEK"
+  ]
+}

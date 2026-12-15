@@ -1,0 +1,803 @@
+{
+ "period": [
+  2019,
+  2025
+ ],
+ "totals": {
+  "system_c8": 1286.0,
+  "epilepsy_G40": 829.0,
+  "depression_total": 391.0,
+  "unipolar_F32F33": 347.0,
+  "bipolar_F31_3to5": 44.0,
+  "other": 66.0,
+  "generator_d8": 1216.0,
+  "electrode_84": 956.0,
+  "electrode_84_with_c8": 906.0,
+  "electrode_removal_a2": 171.0,
+  "electrode_revision_92": 36.0,
+  "any_vns_episode": 2736.0,
+  "depression_share_pct": 30.404354587869364,
+  "epilepsy_share_pct": 64.46345256609642,
+  "other_share_pct": 5.132192846034215,
+  "c8_with_84_pct": 70.45101088646967
+ },
+ "annual": [
+  {
+   "year": 2019,
+   "system_c8": 219.0,
+   "epilepsy_G40": 128.0,
+   "unipolar_F32F33": 69.0,
+   "bipolar_F31_3to5": 10.0,
+   "depression_total": 79.0,
+   "other": 12.0,
+   "generator_d8": 140.0,
+   "electrode_84": 155.0,
+   "electrode_84_with_c8": 141.0,
+   "electrode_84_without_c8": 14.0,
+   "electrode_removal_a2": 30.0,
+   "electrode_revision_92": 9.0,
+   "any_vns_episode": 407.0,
+   "depression_share_pct": 36.07,
+   "epilepsy_share_pct": 58.45,
+   "other_share_pct": 5.48
+  },
+  {
+   "year": 2020,
+   "system_c8": 182.0,
+   "epilepsy_G40": 112.0,
+   "unipolar_F32F33": 48.0,
+   "bipolar_F31_3to5": 7.0,
+   "depression_total": 55.0,
+   "other": 15.0,
+   "generator_d8": 164.0,
+   "electrode_84": 126.0,
+   "electrode_84_with_c8": 119.0,
+   "electrode_84_without_c8": 7.0,
+   "electrode_removal_a2": 14.0,
+   "electrode_revision_92": 8.0,
+   "any_vns_episode": 369.0,
+   "depression_share_pct": 30.22,
+   "epilepsy_share_pct": 61.54,
+   "other_share_pct": 8.24
+  },
+  {
+   "year": 2021,
+   "system_c8": 199.0,
+   "epilepsy_G40": 134.0,
+   "unipolar_F32F33": 48.0,
+   "bipolar_F31_3to5": 7.0,
+   "depression_total": 55.0,
+   "other": 10.0,
+   "generator_d8": 143.0,
+   "electrode_84": 137.0,
+   "electrode_84_with_c8": 133.0,
+   "electrode_84_without_c8": 4.0,
+   "electrode_removal_a2": 25.0,
+   "electrode_revision_92": 5.0,
+   "any_vns_episode": 373.0,
+   "depression_share_pct": 27.64,
+   "epilepsy_share_pct": 67.34,
+   "other_share_pct": 5.03
+  },
+  {
+   "year": 2022,
+   "system_c8": 154.0,
+   "epilepsy_G40": 100.0,
+   "unipolar_F32F33": 41.0,
+   "bipolar_F31_3to5": 5.0,
+   "depression_total": 46.0,
+   "other": 8.0,
+   "generator_d8": 184.0,
+   "electrode_84": 120.0,
+   "electrode_84_with_c8": 113.0,
+   "electrode_84_without_c8": 7.0,
+   "electrode_removal_a2": 22.0,
+   "electrode_revision_92": 8.0,
+   "any_vns_episode": 370.0,
+   "depression_share_pct": 29.87,
+   "epilepsy_share_pct": 64.94,
+   "other_share_pct": 5.19
+  },
+  {
+   "year": 2023,
+   "system_c8": 152.0,
+   "epilepsy_G40": 104.0,
+   "unipolar_F32F33": 37.0,
+   "bipolar_F31_3to5": 2.0,
+   "depression_total": 39.0,
+   "other": 9.0,
+   "generator_d8": 197.0,
+   "electrode_84": 106.0,
+   "electrode_84_with_c8": 102.0,
+   "electrode_84_without_c8": 4.0,
+   "electrode_removal_a2": 21.0,
+   "electrode_revision_92": 2.0,
+   "any_vns_episode": 372.0,
+   "depression_share_pct": 25.66,
+   "epilepsy_share_pct": 68.42,
+   "other_share_pct": 5.92
+  },
+  {
+   "year": 2024,
+   "system_c8": 182.0,
+   "epilepsy_G40": 125.0,
+   "unipolar_F32F33": 47.0,
+   "bipolar_F31_3to5": 6.0,
+   "depression_total": 53.0,
+   "other": 4.0,
+   "generator_d8": 192.0,
+   "electrode_84": 152.0,
+   "electrode_84_with_c8": 150.0,
+   "electrode_84_without_c8": 2.0,
+   "electrode_removal_a2": 32.0,
+   "electrode_revision_92": 2.0,
+   "any_vns_episode": 411.0,
+   "depression_share_pct": 29.12,
+   "epilepsy_share_pct": 68.68,
+   "other_share_pct": 2.2
+  },
+  {
+   "year": 2025,
+   "system_c8": 198.0,
+   "epilepsy_G40": 126.0,
+   "unipolar_F32F33": 57.0,
+   "bipolar_F31_3to5": 7.0,
+   "depression_total": 64.0,
+   "other": 8.0,
+   "generator_d8": 196.0,
+   "electrode_84": 160.0,
+   "electrode_84_with_c8": 148.0,
+   "electrode_84_without_c8": 12.0,
+   "electrode_removal_a2": 27.0,
+   "electrode_revision_92": 2.0,
+   "any_vns_episode": 434.0,
+   "depression_share_pct": 32.32,
+   "epilepsy_share_pct": 63.64,
+   "other_share_pct": 4.04
+  }
+ ],
+ "trends": {
+  "system_c8": {
+   "apc": -2.1165098521442216,
+   "lo": -8.391838624396375,
+   "hi": 4.588690567006215,
+   "dispersion": 3.413593971377356,
+   "p": 0.4443717866460119,
+   "df": 5
+  },
+  "system_c8_excl_2020_2021": {
+   "apc": -2.2816973183348854,
+   "lo": -13.023146522152961,
+   "hi": 9.786297125793485,
+   "dispersion": 5.30204776347547,
+   "p": 0.5729496955900968,
+   "df": 3
+  },
+  "epilepsy_G40": {
+   "apc": -0.30111617300732085,
+   "lo": -5.974378237650502,
+   "hi": 5.714455805155705,
+   "dispersion": 1.7224504540335759,
+   "p": 0.8998929709849479,
+   "df": 5
+  },
+  "epilepsy_G40_excl_2020_2021": {
+   "apc": -0.07275365360146502,
+   "lo": -8.852988525473737,
+   "hi": 9.55328541040046,
+   "dispersion": 2.0665329750774393,
+   "p": 0.9814893231641623,
+   "df": 3
+  },
+  "depression_total": {
+   "apc": -4.076583786996702,
+   "lo": -14.247665342507576,
+   "hi": 7.300889412800626,
+   "dispersion": 2.9607684335273485,
+   "p": 0.3836615526381545,
+   "df": 5
+  },
+  "depression_total_excl_2020_2021": {
+   "apc": -5.39717833733836,
+   "lo": -21.549989148427308,
+   "hi": 14.081486661234099,
+   "dispersion": 4.426399328681533,
+   "p": 0.4152085289635969,
+   "df": 3
+  },
+  "other": {
+   "apc": -12.59033275489715,
+   "lo": -25.647212234018667,
+   "hi": 2.759427823301408,
+   "dispersion": 0.6291752201935464,
+   "p": 0.0855249632395916,
+   "df": 5
+  },
+  "other_excl_2020_2021": {
+   "apc": -10.019966575674811,
+   "lo": -28.322800796719992,
+   "hi": 12.956512043402757,
+   "dispersion": 0.6688740615010295,
+   "p": 0.2360497727055279,
+   "df": 3
+  },
+  "generator_d8": {
+   "apc": 5.898496872713932,
+   "lo": 1.8401255732589217,
+   "hi": 10.118595953939934,
+   "dispersion": 1.1148392502462563,
+   "p": 0.013022070611689817,
+   "df": 5
+  },
+  "generator_d8_excl_2020_2021": {
+   "apc": 5.660328598857833,
+   "lo": 0.15528004219464986,
+   "hi": 11.467962896367156,
+   "dispersion": 0.7703851244301404,
+   "p": 0.04661051538487169,
+   "df": 3
+  },
+  "any_vns_episode": {
+   "apc": 1.5101071370264174,
+   "lo": -1.5990493782438997,
+   "hi": 4.7175030918079175,
+   "dispersion": 1.6018096863790454,
+   "p": 0.27048995407463355,
+   "df": 5
+  },
+  "any_vns_episode_excl_2020_2021": {
+   "apc": 0.9403580145055157,
+   "lo": -4.205798494493429,
+   "hi": 6.36297099371772,
+   "dispersion": 2.2549552496124394,
+   "p": 0.6090290952864971,
+   "df": 3
+  },
+  "depression_share_logit": {
+   "or_per_year": 0.9734584536969074,
+   "lo": 0.9030127959592096,
+   "hi": 1.0493997043169025,
+   "dispersion": 0.005576700506585761
+  }
+ },
+ "rates": {
+  "years": [
+   2019,
+   2020,
+   2021,
+   2022,
+   2023,
+   2024,
+   2025
+  ],
+  "denominator_source": "Destatis hospital diagnosis statistics, GENESIS 23131-0001",
+  "epi_rate_pooled": 95.01040644741306,
+  "dep_rate_pooled": 19.446999081451544,
+  "pooled_rr": {
+   "rr": 4.8787088233775515,
+   "lo": 4.066629409910191,
+   "hi": 5.8529552078923315,
+   "dispersion": 1.353331111347118,
+   "heterogeneity_lr": 7.9565600231805576,
+   "heterogeneity_df": 6,
+   "heterogeneity_p": 0.24130314147057494
+  },
+  "epi_rate_trend": {
+   "apc": 1.2633311077852483,
+   "lo": -3.8441677268069907,
+   "hi": 6.642124399808247,
+   "dispersion": 1.3846451928065322,
+   "p": 0.5602601292908183,
+   "df": 5
+  },
+  "dep_rate_trend": {
+   "apc": -4.467602311802333,
+   "lo": -12.697885615004834,
+   "hi": 4.5385793041518685,
+   "dispersion": 1.7357571975520938,
+   "p": 0.24900261428161052,
+   "df": 5
+  },
+  "denominator_trend_epi": {
+   "apc": -1.5823754906258203,
+   "lo": -3.8010405434563244,
+   "hi": 0.6874592904892785,
+   "dispersion": 274.4262927619211,
+   "p": 0.13206239928082075,
+   "df": 5
+  },
+  "denominator_trend_dep": {
+   "apc": 1.1368132775207762,
+   "lo": -1.0393754611963124,
+   "hi": 3.3608573874886805,
+   "dispersion": 510.9043266117386,
+   "p": 0.23916954688336997,
+   "df": 5
+  },
+  "denominators": {
+   "2019": {
+    "G40": 140073.0,
+    "F32F33": 264397.0
+   },
+   "2020": {
+    "G40": 124126.0,
+    "F32F33": 234040.0
+   },
+   "2021": {
+    "G40": 122075.0,
+    "F32F33": 244895.0
+   },
+   "2022": {
+    "G40": 119852.0,
+    "F32F33": 252168.0
+   },
+   "2023": {
+    "G40": 121218.0,
+    "F32F33": 259026.0
+   },
+   "2024": {
+    "G40": 121905.0,
+    "F32F33": 261621.0
+   },
+   "2025": {
+    "G40": 123287.0,
+    "F32F33": 268190.0
+   }
+  },
+  "annual": [
+   {
+    "year": 2019,
+    "epi_k": 128.0,
+    "epi_den": 140073.0,
+    "epi_rate": 91.381,
+    "epi_lo": 76.237,
+    "epi_hi": 108.652,
+    "dep_k": 69.0,
+    "dep_den": 264397.0,
+    "dep_rate": 26.097,
+    "dep_lo": 20.305,
+    "dep_hi": 33.028,
+    "rate_ratio": 3.502,
+    "rr_lo": 2.593,
+    "rr_hi": 4.763
+   },
+   {
+    "year": 2020,
+    "epi_k": 112.0,
+    "epi_den": 124126.0,
+    "epi_rate": 90.231,
+    "epi_lo": 74.296,
+    "epi_hi": 108.571,
+    "dep_k": 48.0,
+    "dep_den": 234040.0,
+    "dep_rate": 20.509,
+    "dep_lo": 15.122,
+    "dep_hi": 27.192,
+    "rate_ratio": 4.4,
+    "rr_lo": 3.111,
+    "rr_hi": 6.305
+   },
+   {
+    "year": 2021,
+    "epi_k": 134.0,
+    "epi_den": 122075.0,
+    "epi_rate": 109.769,
+    "epi_lo": 91.971,
+    "epi_hi": 130.006,
+    "dep_k": 48.0,
+    "dep_den": 244895.0,
+    "dep_rate": 19.6,
+    "dep_lo": 14.452,
+    "dep_hi": 25.987,
+    "rate_ratio": 5.6,
+    "rr_lo": 4.0,
+    "rr_hi": 7.959
+   },
+   {
+    "year": 2022,
+    "epi_k": 100.0,
+    "epi_den": 119852.0,
+    "epi_rate": 83.436,
+    "epi_lo": 67.887,
+    "epi_hi": 101.481,
+    "dep_k": 41.0,
+    "dep_den": 252168.0,
+    "dep_rate": 16.259,
+    "dep_lo": 11.668,
+    "dep_hi": 22.057,
+    "rate_ratio": 5.132,
+    "rr_lo": 3.534,
+    "rr_hi": 7.573
+   },
+   {
+    "year": 2023,
+    "epi_k": 104.0,
+    "epi_den": 121218.0,
+    "epi_rate": 85.796,
+    "epi_lo": 70.101,
+    "epi_hi": 103.956,
+    "dep_k": 37.0,
+    "dep_den": 259026.0,
+    "dep_rate": 14.284,
+    "dep_lo": 10.057,
+    "dep_hi": 19.689,
+    "rate_ratio": 6.006,
+    "rr_lo": 4.091,
+    "rr_hi": 8.994
+   },
+   {
+    "year": 2024,
+    "epi_k": 125.0,
+    "epi_den": 121905.0,
+    "epi_rate": 102.539,
+    "epi_lo": 85.352,
+    "epi_hi": 122.17,
+    "dep_k": 47.0,
+    "dep_den": 261621.0,
+    "dep_rate": 17.965,
+    "dep_lo": 13.2,
+    "dep_hi": 23.89,
+    "rate_ratio": 5.708,
+    "rr_lo": 4.051,
+    "rr_hi": 8.162
+   },
+   {
+    "year": 2025,
+    "epi_k": 126.0,
+    "epi_den": 123287.0,
+    "epi_rate": 102.201,
+    "epi_lo": 85.136,
+    "epi_hi": 121.683,
+    "dep_k": 57.0,
+    "dep_den": 268190.0,
+    "dep_rate": 21.254,
+    "dep_lo": 16.097,
+    "dep_hi": 27.536,
+    "rate_ratio": 4.809,
+    "rr_lo": 3.49,
+    "rr_hi": 6.696
+   }
+  ],
+  "dep_rate_first_last": [
+   26.09711910498228,
+   21.25358887355979
+  ],
+  "epi_rate_first_last": [
+   91.38092280453763,
+   102.20055642525165
+  ]
+ },
+ "other_reclassification": {
+  "other_with_secondary_depression": 16.0,
+  "other_with_secondary_epilepsy": 28.0,
+  "other_total": 66.0,
+  "annual": [
+   {
+    "year": 2019,
+    "other": 12.0,
+    "sec_dep": 3.0,
+    "sec_epi": 5.0
+   },
+   {
+    "year": 2020,
+    "other": 15.0,
+    "sec_dep": 5.0,
+    "sec_epi": 7.0
+   },
+   {
+    "year": 2021,
+    "other": 10.0,
+    "sec_dep": 2.0,
+    "sec_epi": 4.0
+   },
+   {
+    "year": 2022,
+    "other": 8.0,
+    "sec_dep": 1.0,
+    "sec_epi": 4.0
+   },
+   {
+    "year": 2023,
+    "other": 9.0,
+    "sec_dep": 3.0,
+    "sec_epi": 1.0
+   },
+   {
+    "year": 2024,
+    "other": 4.0,
+    "sec_dep": 0.0,
+    "sec_epi": 2.0
+   },
+   {
+    "year": 2025,
+    "other": 8.0,
+    "sec_dep": 2.0,
+    "sec_epi": 5.0
+   }
+  ]
+ },
+ "denominator_agreement": [
+  {
+   "year": 2020,
+   "G40_inek": 126479.0,
+   "G40_destatis": 124126.0,
+   "F32F33_inek": 306078.0,
+   "F32F33_inek_drg_only": 8429.0,
+   "F32F33_destatis": 234040.0
+  },
+  {
+   "year": 2021,
+   "G40_inek": 124820.0,
+   "G40_destatis": 122075.0,
+   "F32F33_inek": 326646.0,
+   "F32F33_inek_drg_only": 7745.0,
+   "F32F33_destatis": 244895.0
+  },
+  {
+   "year": 2022,
+   "G40_inek": 122444.0,
+   "G40_destatis": 119852.0,
+   "F32F33_inek": 348578.0,
+   "F32F33_inek_drg_only": 7070.0,
+   "F32F33_destatis": 252168.0
+  },
+  {
+   "year": 2023,
+   "G40_inek": 123796.0,
+   "G40_destatis": 121218.0,
+   "F32F33_inek": 365492.0,
+   "F32F33_inek_drg_only": 6708.0,
+   "F32F33_destatis": 259026.0
+  },
+  {
+   "year": 2024,
+   "G40_inek": 124656.0,
+   "G40_destatis": 121905.0,
+   "F32F33_inek": 377624.0,
+   "F32F33_inek_drg_only": 6568.0,
+   "F32F33_destatis": 261621.0
+  },
+  {
+   "year": 2025,
+   "G40_inek": 126377.0,
+   "G40_destatis": 123287.0,
+   "F32F33_inek": 391095.0,
+   "F32F33_inek_drg_only": 6134.0,
+   "F32F33_destatis": 268190.0
+  }
+ ],
+ "sensitivity": [
+  {
+   "analysis": "Primary definition",
+   "years": "2019-2025",
+   "epi_k": 829.0,
+   "dep_k": 347.0,
+   "epi_rate": 95.0104,
+   "dep_rate": 19.447,
+   "rr": 4.8787,
+   "lo": 4.0666,
+   "hi": 5.853,
+   "dispersion": 1.3533,
+   "heterogeneity_lr": 7.9566,
+   "heterogeneity_df": 6,
+   "heterogeneity_p": 0.2413,
+   "note": "G40 vs F32/F33; Destatis denominators"
+  },
+  {
+   "analysis": "Bipolar depressive episodes added",
+   "years": "2019-2025",
+   "epi_k": 829.0,
+   "dep_k": 391.0,
+   "epi_rate": 95.0104,
+   "dep_rate": 20.1567,
+   "rr": 4.7051,
+   "lo": 3.872,
+   "hi": 5.7173,
+   "dispersion": 1.6838,
+   "heterogeneity_lr": 9.9533,
+   "heterogeneity_df": 6,
+   "heterogeneity_p": 0.1266,
+   "note": "numerator adds F31.3-F31.5; denominator adds all F31 episodes (4-digit counts not published)"
+  },
+  {
+   "analysis": "Secondary-diagnosis reassignment",
+   "years": "2019-2025",
+   "epi_k": 857.0,
+   "dep_k": 363.0,
+   "epi_rate": 98.2194,
+   "dep_rate": 20.3437,
+   "rr": 4.818,
+   "lo": 4.0237,
+   "hi": 5.7692,
+   "dispersion": 1.3815,
+   "heterogeneity_lr": 8.1232,
+   "heterogeneity_df": 6,
+   "heterogeneity_p": 0.2292,
+   "note": "episodes with another principal diagnosis assigned to the indication coded as secondary diagnosis"
+  },
+  {
+   "analysis": "InEK DRG + PSY denominators",
+   "years": "2020-2025",
+   "epi_k": 701.0,
+   "dep_k": 278.0,
+   "epi_rate": 93.645,
+   "dep_rate": 13.141,
+   "rr": 7.1159,
+   "lo": 5.9298,
+   "hi": 8.5392,
+   "dispersion": 0.6164,
+   "heterogeneity_lr": 3.0396,
+   "heterogeneity_df": 5,
+   "heterogeneity_p": 0.6939,
+   "note": "same billing data as the numerators; includes partial inpatient (day-clinic) episodes"
+  },
+  {
+   "analysis": "Severe-episode codes only",
+   "years": "2020-2025",
+   "epi_k": 701.0,
+   "dep_k": 225.0,
+   "epi_rate": 93.645,
+   "dep_rate": 16.9337,
+   "rr": 5.533,
+   "lo": 4.5432,
+   "hi": 6.7383,
+   "dispersion": 0.7934,
+   "heterogeneity_lr": 3.9811,
+   "heterogeneity_df": 5,
+   "heterogeneity_p": 0.5521,
+   "note": "F32.2/F32.3/F33.2/F33.3 in numerator and denominator (InEK DRG + PSY)"
+  },
+  {
+   "analysis": "Excluding 2020-2021",
+   "years": "2019, 2022, 2023, 2024, 2025",
+   "epi_k": 583.0,
+   "dep_k": 251.0,
+   "epi_rate": 93.0812,
+   "dep_rate": 19.2278,
+   "rr": 4.8335,
+   "lo": 3.6595,
+   "hi": 6.384,
+   "dispersion": 1.7609,
+   "heterogeneity_lr": 6.9003,
+   "heterogeneity_df": 4,
+   "heterogeneity_p": 0.1413,
+   "note": "pandemic years removed"
+  }
+ ],
+ "jan_may": {
+  "2024": {
+   "c8_all": 85,
+   "c8_pG40": 52,
+   "c8_pDep": 29,
+   "c8_pBip": null
+  },
+  "2025": {
+   "c8_all": 74,
+   "c8_pG40": 52,
+   "c8_pDep": 14,
+   "c8_pBip": 5
+  },
+  "2026": {
+   "c8_all": 78,
+   "c8_pG40": 53,
+   "c8_pDep": 20,
+   "c8_pBip": null
+  }
+ },
+ "per_million": {
+  "mean_system": 2.206878218138734,
+  "mean_epi": 1.4225641022126598,
+  "mean_dep": 0.6709995067016846,
+  "annual": [
+   {
+    "year": 2019,
+    "system_per_million": 2.638,
+    "epi_per_million": 1.542,
+    "dep_per_million": 0.952
+   },
+   {
+    "year": 2020,
+    "system_per_million": 2.188,
+    "epi_per_million": 1.347,
+    "dep_per_million": 0.661
+   },
+   {
+    "year": 2021,
+    "system_per_million": 2.393,
+    "epi_per_million": 1.611,
+    "dep_per_million": 0.661
+   },
+   {
+    "year": 2022,
+    "system_per_million": 1.85,
+    "epi_per_million": 1.201,
+    "dep_per_million": 0.553
+   },
+   {
+    "year": 2023,
+    "system_per_million": 1.829,
+    "epi_per_million": 1.251,
+    "dep_per_million": 0.469
+   },
+   {
+    "year": 2024,
+    "system_per_million": 2.181,
+    "epi_per_million": 1.498,
+    "dep_per_million": 0.635
+   },
+   {
+    "year": 2025,
+    "system_per_million": 2.369,
+    "epi_per_million": 1.508,
+    "dep_per_million": 0.766
+   }
+  ]
+ },
+ "last_year_vs_trend": {
+  "year": 2025,
+  "trend_years": [
+   2019,
+   2024
+  ],
+  "system_c8": {
+   "observed": 198.0,
+   "predicted": 151.39206244430144,
+   "pi_lo": 104.0,
+   "pi_hi": 208.0,
+   "dispersion": 2.5749394107029913
+  },
+  "epilepsy_G40": {
+   "observed": 126.0,
+   "predicted": 110.03720928059829,
+   "pi_lo": 76.0,
+   "pi_hi": 153.0,
+   "dispersion": 1.8897960112839032
+  },
+  "depression_total": {
+   "observed": 64.0,
+   "predicted": 38.04945655217128,
+   "pi_lo": 20.0,
+   "pi_hi": 63.0,
+   "dispersion": 1.746484821432957
+  }
+ },
+ "demographics": {
+  "epilepsy": {
+   "n": 829.0,
+   "male_pct": 48.13184559710495,
+   "under18_pct": 23.39758745476478,
+   "age18_49_pct": 63.8102533172497,
+   "age50_64_pct": 10.373003618817851,
+   "age65plus_pct": 2.4116043425814233,
+   "los_mean": 4.650784077201447
+  },
+  "unipolar": {
+   "n": 347.0,
+   "male_pct": 39.19440922190201,
+   "under18_pct": 0.0,
+   "age18_49_pct": 45.24717579250721,
+   "age50_64_pct": 37.175273775216134,
+   "age65plus_pct": 17.579221902017288,
+   "los_mean": 3.136887608069164
+  },
+  "bipolar": {
+   "n": 42.0,
+   "male_pct": 42.857142857142854,
+   "under18_pct": 0.0,
+   "age18_49_pct": 33.338095238095235,
+   "age50_64_pct": 42.85952380952381,
+   "age65plus_pct": 23.81047619047619,
+   "los_mean": 2.988095238095238
+  },
+  "all_c8": {
+   "n": 1286.0,
+   "male_pct": 45.334758942457235,
+   "under18_pct": 16.021858475894245,
+   "age18_49_pct": 56.3784603421462,
+   "age50_64_pct": 19.674564541213062,
+   "age65plus_pct": 7.932643856920684,
+   "los_mean": 4.705287713841369
+  }
+ },
+ "hospital_1000plus_beds_pct_lower_bound": 58.631415241057546
+}
